@@ -21,6 +21,8 @@ public:
     void setDepartureTime(int totalMinutes);
     int  getDepartureTime() const;
 
+    int  getId() const;
+
     friend std::ostream& operator<<(std::ostream& os, const TRAIN& t);
     friend std::istream& operator>>(std::istream& is, TRAIN& t);
 

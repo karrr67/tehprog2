@@ -96,6 +96,8 @@ void TRAIN::setDepartureTime(int totalMinutes) {
 
 int TRAIN::getDepartureTime() const { return departureTime; }
 
+int TRAIN::getId() const { return id; }
+
 std::ostream& operator<<(std::ostream& os, const TRAIN& t) {
     os << "Поезд #" << t.trainNumber
        << " | в " << t.destination
